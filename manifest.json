@@ -1,0 +1,9 @@
+{
+  "name": "AyuEdu - Class 10 Board Prep",
+  "short_name": "AyuEdu",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b192c",
+  "theme_color": "#0284c7",
+  "description": "All-in-one Class 10 Board Exam Preparation Platform with PYQs, Custom Practice, vAyu AI, Test Series, and Doubt Solving."
+}

@@ -1,0 +1,4 @@
+subject,chapter,year,type,difficulty,question,option_a,option_b,option_c,option_d,answer,explanation
+Maths,Real Numbers,2024,MCQ,Easy,"The HCF of 96 and 404 is:",2,4,8,12,4,"96 = 2^5 * 3 and 404 = 2^2 * 101"
+Science,Electricity,2023,Subjective,Medium,"State Ohm's Law and write its formula.",,,,,"At constant temperature, V is directly proportional to I (V = IR).","Standard CBSE 2-mark definition"
+AI,Evaluation,2024,MCQ,Medium,"Which metric combines Precision and Recall?",Accuracy,F1 Score,MSE,MAE,F1 Score,"Harmonic mean of Precision and Recall"
